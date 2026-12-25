@@ -1,0 +1,37 @@
+{
+  "$schema": "https://docs.page/schema.json",
+  "name": "Dawnwalker Patch 1.2 Quest & Relic Atlas",
+  "description": "Structured Patch 1.2.0 quest outcomes, Saint Relics, Boss Blood Phial math, romance compatibility, and New Game Plus reference maintained by Dawnwalker Wiki.",
+  "theme": {
+    "primary": "#9B1C1C"
+  },
+  "social": {
+    "github": "aufarfathoni/dawnwalker-quest-atlas"
+  },
+  "seo": {
+    "noindex": false
+  },
+  "sidebar": [
+    {
+      "group": "Patch 1.2 Reference Atlas",
+      "pages": [
+        {
+          "title": "Overview & Navigation",
+          "href": "/"
+        },
+        {
+          "title": "Saint Relics & Nareh Forge",
+          "href": "/saint-relics-and-forge"
+        },
+        {
+          "title": "Boss Blood Phials & Healing",
+          "href": "/boss-blood-phials"
+        },
+        {
+          "title": "Romance Cutoffs & NG+ 1.2",
+          "href": "/romance-and-ng-plus"
+        }
+      ]
+    }
+  ]
+}
